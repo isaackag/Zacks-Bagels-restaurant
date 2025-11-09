@@ -1,0 +1,119 @@
+body{
+    margin: 0;
+    background-image:  url("/images/background.png");
+    background-repeat: repeat;
+    background-attachment: fixed;
+    background-size:50%;
+    background-position: center;
+    font-family: 'Chewy', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+}
+
+ul li{
+    float: left;
+}
+
+ul li a{
+    display: block;
+    padding: 14px 16px;
+    text-decoration: none;
+    color: black;
+}
+
+.navbar{
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 10px;
+    background-color: antiquewhite;
+    width: 100%;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 5px 5px;
+    margin-top: 15px;
+}
+
+.icon_color{
+    color: black;
+}
+
+.logo_container{
+    display: flex;
+    justify-content: center;
+    height: 100px;
+}
+
+.logo{
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+.bagel_image{
+    object-fit:contain;
+    width: 1000px;
+    height: 150vh;
+}
+
+.footer{
+    background-color: antiquewhite;
+    padding: 40px 0 20px;
+    margin-top: 50px;
+    width: 100%;
+}
+
+.footer__section {
+    margin: 20px;
+    min-width: 250px;
+}
+
+.footer__section h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.footer__section p {
+    color: #666;
+    line-height: 1.6;
+    margin: 5px 0;
+}
+
+.footer__social {
+    display: flex;
+    gap: 15px;
+}
+
+.footer__social a:hover {
+    color: #666;
+}
+
+.footer__bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.footer__content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    background-color: antiquewhite;
+}
